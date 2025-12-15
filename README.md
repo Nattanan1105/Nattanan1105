@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Nattanan Wichitwattanaphong
 
-<!--
-**Nattanan1105/Nattanan1105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+I am a student in **268 – DevOps** course.  
+This GitHub profile is created as an **online resume**  
+to demonstrate my understanding of GitHub and DevOps concepts.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Git & GitHub
+- Basic Linux
+- DevOps Fundamentals
+- Basic CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Repositories
+- **my-first-repo**  
+ 🔗 https://github.com/Nattanan1105/my-first-repo  
+ My first repository for practicing GitHub and version control.
+
+## 🎯 Career Objective
+To develop DevOps skills and gain hands-on experience  
+that can be applied in real-world working environments.
+
+## 📫 Contact
+- Email: (Nattanan.wi@ku.th)
